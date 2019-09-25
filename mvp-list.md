@@ -16,5 +16,5 @@ Splatwise, a Splitwise clone, is a personal finances application that allows use
 ### 5. Transaction History (10/08/2019, 2 days)
 * Logged in users can view their transaction history
 ### 6. Comments (10/10/2019, 1 day)
-* Users can add comments to individual expenses 
+* Logged in users can add comments to individual expenses 
 ### 7. Production README (10/11/2019, 0.5 days)
