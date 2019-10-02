@@ -27,8 +27,8 @@
 | accepted        | boolean   | not null                  |
 
 * `requester_id` references `users`
-* index on `requester_id`
 * `requestee_id` references `users`
+* index on `requester_id`
 * index on `requestee_id`
 
 
