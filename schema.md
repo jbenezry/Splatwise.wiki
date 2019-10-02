@@ -17,6 +17,21 @@
 * index on `session_token, unique: true`
 
 
+## `friendships`
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| id              | integer   | not null, primary key     |
+| requester_id    | integer   | not null, indexed, unique |
+| requestee_id    | integer   | not null, indexed, unique |
+| accepted        | boolean   | not null                  |
+
+* `requester_id` references `users`
+* index on `requester_id`
+* `requestee_id` references `users`
+* index on `requestee_id`
+
+
 ## `expenses`
 
 | column name      | data type | details                        |
@@ -37,6 +52,7 @@
 * `originator_id` references `users`
 * index on `originator_id`
 * check on `split_type`
+
 
 ## `comments`
 
