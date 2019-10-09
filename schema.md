@@ -22,15 +22,15 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| requester_id    | integer   | not null, indexed, unique |
-| requestee_id    | integer   | not null, indexed, unique |
-| accepted        | boolean   | not null                  |
+| inviter_id      | integer   | not null, indexed         |
+| invitee_id      | integer   | not null, indexed         |
 
-* `requester_id` references `users`
-* `requestee_id` references `users`
-* index on `requester_id`
-* index on `requestee_id`
-
+* `inviter_id ` references `users`
+* `invitee_id ` references `users`
+* index on `inviter_id` (not explicitly needed, taken care of by joint index)
+* index on `invitee_id` (not explicitly needed, taken care of by joint index)
+* joint index on `inviter_id` and `invitee_id`, `unique: true`
+* joint index on `invitee_id` and `inviter_id`, `unique: true`
 
 ## `expenses`
 
