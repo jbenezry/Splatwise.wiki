@@ -39,12 +39,9 @@
 | id               | integer   | not null, primary key          |
 | amount           | float     | not null                       |
 | description      | string    | not null                       |
-| category         | string    | not null, check                |
 | date             | datetime  | not null                       |
-| image_url        | string    | not null                       |
 | involved_friends | array     | not null                       |
 | payer            | string    | not null, check                |
-| split_type       | string    | not null, check                |
 | originator_id    | integer   | not null, indexed, foreign key |
 | created_at  	   | datetime  | not null                       |
 | updated_at  	   | datetime  | not null                       |
